@@ -161,7 +161,7 @@ function showToast(message) {
 }
 function speak(text) {
   if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
-    showToast('此 Android 瀏覽器不支援語音播放。請使用最新版 Chrome，並啟用系統的文字轉語音輸出。');
+    showToast('此瀏覽器不支援語音播放。請改用最新版 Chrome、Edge 或 Safari。');
     return;
   }
   const synthesis = window.speechSynthesis;
@@ -173,17 +173,17 @@ function speak(text) {
   utterance.onerror = (event) => {
     if (event.error === 'canceled' || event.error === 'interrupted') return;
     if (event.error === 'language-unavailable' || event.error === 'voice-unavailable') {
-      showToast('找不到英文系統語音。請在 Android「文字轉語音輸出」下載英文語音後重試。');
+      showToast('找不到英文語音。請在裝置的語音設定中下載英文語音後重試（Android：文字轉語音輸出）。');
       return;
     }
-    showToast('無法啟動語音播放。請確認 Android 的文字轉語音輸出已啟用，然後重試。');
+    showToast('無法啟動語音播放。請確認裝置的語音輸出已啟用，然後重試。');
   };
   try {
     synthesis.cancel();
     if (synthesis.paused) synthesis.resume();
     synthesis.speak(utterance);
   } catch {
-    showToast('無法啟動語音播放。請確認 Android 的文字轉語音輸出已啟用，然後重試。');
+    showToast('無法啟動語音播放。請確認裝置的語音輸出已啟用，然後重試。');
   }
 }
 function unknownWordKey(word) { return normalize(word.en); }
@@ -318,7 +318,7 @@ function wordSimilarity(expected, actual) {
   const a = normalize(expected).split(' ').filter(Boolean), b = normalize(actual).split(' ').filter(Boolean);
   const dp = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
   for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) dp[i][j] = a[i-1] === b[j-1] ? dp[i-1][j-1] + 1 : Math.max(dp[i-1][j], dp[i][j-1]);
-  return Math.round(5 * dp[a.length][b.length] / Math.max(a.length, b.length, 1));
+  return Math.round(100 * dp[a.length][b.length] / Math.max(a.length, b.length, 1));
 }
 function stopRecognition() { if (recognition) { recognition.abort(); recognition = null; } }
 function practicePronunciation(expected, button, result) {

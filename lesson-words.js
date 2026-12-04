@@ -21,10 +21,10 @@ vegetarian|素食的;vegans|純素者;peanuts|花生;allergic|過敏的;shellfis
 dairy|乳製品;gluten-free|無麩質的;allergy|過敏;fish|魚;raw|生的;cooked|煮熟的
 water|水;sparkling water|氣泡水;coffee|咖啡;sugar|糖;iced|冰的;nonalcoholic|無酒精的
 tea|茶;juice|果汁;pitcher|壺;refill|續杯;straw|吸管;cup|杯子`,
-  work: `meeting|會議;update|進度更新;appreciate|感謝;feedback|回饋;weekend|週末;quick chat|簡短交談
+  work: `meeting|會議;update|更新；進度;appreciate|感謝;feedback|回饋;weekend|週末;quick chat|簡短交談
 working from home|在家工作;show|示範;getting used to|逐漸習慣;system|系統;contact|聯絡;started|開始
 schedule|安排;o'clock|點鐘;move|改期;calendar invite|行事曆邀請;agenda|議程;Thursday|星期四
-update|更新;hear|聽見;share my screen|分享畫面;speak|說話;slowly|慢慢地;missed|沒聽到
+update|更新；進度;hear|聽見;share my screen|分享畫面;speak|說話;slowly|慢慢地;missed|沒聽到
 repeat|重複;main point|重點;understand|理解;timeline|時程;agree|同意;suggestion|建議
 differently|不同地;explore|探討;option|選項;information|資訊;decision|決定;Friday|星期五
 deadline|截止日期;draft|草稿;review|審閱;document|文件;revised version|修訂版本;work|工作

@@ -271,8 +271,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -396,8 +396,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -521,8 +521,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -646,8 +646,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -771,8 +771,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -896,8 +896,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -1021,8 +1021,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -1146,8 +1146,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -1271,8 +1271,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -1396,8 +1396,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -1521,8 +1521,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -1646,8 +1646,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -1771,8 +1771,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -1896,8 +1896,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -2021,8 +2021,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -2146,8 +2146,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -2271,8 +2271,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -2396,8 +2396,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -2521,8 +2521,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -2646,8 +2646,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -2771,8 +2771,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -2896,8 +2896,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -3021,8 +3021,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -3146,8 +3146,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -3271,8 +3271,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -3396,8 +3396,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -3521,8 +3521,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -3646,8 +3646,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -3771,8 +3771,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -3896,8 +3896,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -4021,8 +4021,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -4146,8 +4146,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -4271,8 +4271,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -4396,8 +4396,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -4521,8 +4521,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -4646,8 +4646,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -4771,8 +4771,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -4896,8 +4896,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -5021,8 +5021,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -5146,8 +5146,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -5271,8 +5271,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -5396,8 +5396,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -5521,8 +5521,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -5646,8 +5646,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -5771,8 +5771,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -5896,8 +5896,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -6021,8 +6021,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -6146,8 +6146,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -6271,8 +6271,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -6396,8 +6396,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -6521,8 +6521,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -6646,8 +6646,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -6771,8 +6771,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -6896,8 +6896,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -7021,8 +7021,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -7146,8 +7146,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -7271,8 +7271,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -7396,8 +7396,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -7521,8 +7521,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -7646,8 +7646,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -7771,8 +7771,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -7896,8 +7896,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -8021,8 +8021,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -8146,8 +8146,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -8271,8 +8271,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -8396,8 +8396,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -8521,8 +8521,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -8646,8 +8646,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -8771,8 +8771,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -8896,8 +8896,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -9021,8 +9021,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -9146,8 +9146,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -9271,8 +9271,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -9396,8 +9396,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -9521,8 +9521,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -9646,8 +9646,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -9771,8 +9771,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -9896,8 +9896,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Please change the bags before the final check.",
-      "zh": "最後檢查前，請更換這些行李。",
+      "en": "If you need to change anything, please repack your bags before the final check.",
+      "zh": "如果需要更動，請在最後檢查前重新整理行李。",
       "lessonTemplate": 2
     },
     {
@@ -10178,7 +10178,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is vegetable curry.",
+      "en": "Today's special is the vegetable curry.",
       "zh": "今天的特餐是蔬菜咖哩。",
       "lessonTemplate": 2
     },
@@ -10303,7 +10303,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is mushroom soup.",
+      "en": "Today's special is the mushroom soup.",
       "zh": "今天的特餐是蘑菇湯。",
       "lessonTemplate": 2
     },
@@ -10428,7 +10428,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is seafood salad.",
+      "en": "Today's special is the seafood salad.",
       "zh": "今天的特餐是海鮮沙拉。",
       "lessonTemplate": 2
     },
@@ -10553,7 +10553,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is cheese sandwich.",
+      "en": "Today's special is the cheese sandwich.",
       "zh": "今天的特餐是起司三明治。",
       "lessonTemplate": 2
     },
@@ -10678,7 +10678,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is pumpkin risotto.",
+      "en": "Today's special is the pumpkin risotto.",
       "zh": "今天的特餐是南瓜燉飯。",
       "lessonTemplate": 2
     },
@@ -10803,7 +10803,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is fruit yogurt.",
+      "en": "Today's special is the fruit yogurt.",
       "zh": "今天的特餐是水果優格。",
       "lessonTemplate": 2
     },
@@ -10928,7 +10928,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is chicken rice.",
+      "en": "Today's special is the chicken rice.",
       "zh": "今天的特餐是雞肉飯。",
       "lessonTemplate": 2
     },
@@ -11053,7 +11053,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is tomato pasta.",
+      "en": "Today's special is the tomato pasta.",
       "zh": "今天的特餐是番茄義大利麵。",
       "lessonTemplate": 2
     },
@@ -11178,7 +11178,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is grilled fish.",
+      "en": "Today's special is the grilled fish.",
       "zh": "今天的特餐是烤魚。",
       "lessonTemplate": 2
     },
@@ -11303,7 +11303,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is beef noodles.",
+      "en": "Today's special is the beef noodles.",
       "zh": "今天的特餐是牛肉麵。",
       "lessonTemplate": 2
     },
@@ -11428,7 +11428,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is vegetable curry.",
+      "en": "Today's special is the vegetable curry.",
       "zh": "今天的特餐是蔬菜咖哩。",
       "lessonTemplate": 2
     },
@@ -11553,7 +11553,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is mushroom soup.",
+      "en": "Today's special is the mushroom soup.",
       "zh": "今天的特餐是蘑菇湯。",
       "lessonTemplate": 2
     },
@@ -11678,7 +11678,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is seafood salad.",
+      "en": "Today's special is the seafood salad.",
       "zh": "今天的特餐是海鮮沙拉。",
       "lessonTemplate": 2
     },
@@ -11803,7 +11803,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is cheese sandwich.",
+      "en": "Today's special is the cheese sandwich.",
       "zh": "今天的特餐是起司三明治。",
       "lessonTemplate": 2
     },
@@ -11928,7 +11928,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is pumpkin risotto.",
+      "en": "Today's special is the pumpkin risotto.",
       "zh": "今天的特餐是南瓜燉飯。",
       "lessonTemplate": 2
     },
@@ -12053,7 +12053,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is fruit yogurt.",
+      "en": "Today's special is the fruit yogurt.",
       "zh": "今天的特餐是水果優格。",
       "lessonTemplate": 2
     },
@@ -12178,7 +12178,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is chicken rice.",
+      "en": "Today's special is the chicken rice.",
       "zh": "今天的特餐是雞肉飯。",
       "lessonTemplate": 2
     },
@@ -12303,7 +12303,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is tomato pasta.",
+      "en": "Today's special is the tomato pasta.",
       "zh": "今天的特餐是番茄義大利麵。",
       "lessonTemplate": 2
     },
@@ -12428,7 +12428,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is grilled fish.",
+      "en": "Today's special is the grilled fish.",
       "zh": "今天的特餐是烤魚。",
       "lessonTemplate": 2
     },
@@ -12553,7 +12553,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is beef noodles.",
+      "en": "Today's special is the beef noodles.",
       "zh": "今天的特餐是牛肉麵。",
       "lessonTemplate": 2
     },
@@ -12678,7 +12678,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is vegetable curry.",
+      "en": "Today's special is the vegetable curry.",
       "zh": "今天的特餐是蔬菜咖哩。",
       "lessonTemplate": 2
     },
@@ -12803,7 +12803,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is mushroom soup.",
+      "en": "Today's special is the mushroom soup.",
       "zh": "今天的特餐是蘑菇湯。",
       "lessonTemplate": 2
     },
@@ -12928,7 +12928,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is seafood salad.",
+      "en": "Today's special is the seafood salad.",
       "zh": "今天的特餐是海鮮沙拉。",
       "lessonTemplate": 2
     },
@@ -13053,7 +13053,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is cheese sandwich.",
+      "en": "Today's special is the cheese sandwich.",
       "zh": "今天的特餐是起司三明治。",
       "lessonTemplate": 2
     },
@@ -13178,7 +13178,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is pumpkin risotto.",
+      "en": "Today's special is the pumpkin risotto.",
       "zh": "今天的特餐是南瓜燉飯。",
       "lessonTemplate": 2
     },
@@ -13303,7 +13303,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is fruit yogurt.",
+      "en": "Today's special is the fruit yogurt.",
       "zh": "今天的特餐是水果優格。",
       "lessonTemplate": 2
     },
@@ -13428,7 +13428,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is chicken rice.",
+      "en": "Today's special is the chicken rice.",
       "zh": "今天的特餐是雞肉飯。",
       "lessonTemplate": 2
     },
@@ -13553,7 +13553,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is tomato pasta.",
+      "en": "Today's special is the tomato pasta.",
       "zh": "今天的特餐是番茄義大利麵。",
       "lessonTemplate": 2
     },
@@ -13678,7 +13678,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is grilled fish.",
+      "en": "Today's special is the grilled fish.",
       "zh": "今天的特餐是烤魚。",
       "lessonTemplate": 2
     },
@@ -13803,7 +13803,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is beef noodles.",
+      "en": "Today's special is the beef noodles.",
       "zh": "今天的特餐是牛肉麵。",
       "lessonTemplate": 2
     },
@@ -13928,7 +13928,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is vegetable curry.",
+      "en": "Today's special is the vegetable curry.",
       "zh": "今天的特餐是蔬菜咖哩。",
       "lessonTemplate": 2
     },
@@ -14053,7 +14053,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is mushroom soup.",
+      "en": "Today's special is the mushroom soup.",
       "zh": "今天的特餐是蘑菇湯。",
       "lessonTemplate": 2
     },
@@ -14178,7 +14178,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is seafood salad.",
+      "en": "Today's special is the seafood salad.",
       "zh": "今天的特餐是海鮮沙拉。",
       "lessonTemplate": 2
     },
@@ -14303,7 +14303,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is cheese sandwich.",
+      "en": "Today's special is the cheese sandwich.",
       "zh": "今天的特餐是起司三明治。",
       "lessonTemplate": 2
     },
@@ -14428,7 +14428,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is pumpkin risotto.",
+      "en": "Today's special is the pumpkin risotto.",
       "zh": "今天的特餐是南瓜燉飯。",
       "lessonTemplate": 2
     },
@@ -14553,7 +14553,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is fruit yogurt.",
+      "en": "Today's special is the fruit yogurt.",
       "zh": "今天的特餐是水果優格。",
       "lessonTemplate": 2
     },
@@ -14678,7 +14678,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is chicken rice.",
+      "en": "Today's special is the chicken rice.",
       "zh": "今天的特餐是雞肉飯。",
       "lessonTemplate": 2
     },
@@ -14803,7 +14803,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is tomato pasta.",
+      "en": "Today's special is the tomato pasta.",
       "zh": "今天的特餐是番茄義大利麵。",
       "lessonTemplate": 2
     },
@@ -14928,7 +14928,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is grilled fish.",
+      "en": "Today's special is the grilled fish.",
       "zh": "今天的特餐是烤魚。",
       "lessonTemplate": 2
     },
@@ -15053,7 +15053,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is beef noodles.",
+      "en": "Today's special is the beef noodles.",
       "zh": "今天的特餐是牛肉麵。",
       "lessonTemplate": 2
     },
@@ -15178,7 +15178,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is vegetable curry.",
+      "en": "Today's special is the vegetable curry.",
       "zh": "今天的特餐是蔬菜咖哩。",
       "lessonTemplate": 2
     },
@@ -15303,7 +15303,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is mushroom soup.",
+      "en": "Today's special is the mushroom soup.",
       "zh": "今天的特餐是蘑菇湯。",
       "lessonTemplate": 2
     },
@@ -15428,7 +15428,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is seafood salad.",
+      "en": "Today's special is the seafood salad.",
       "zh": "今天的特餐是海鮮沙拉。",
       "lessonTemplate": 2
     },
@@ -15553,7 +15553,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is cheese sandwich.",
+      "en": "Today's special is the cheese sandwich.",
       "zh": "今天的特餐是起司三明治。",
       "lessonTemplate": 2
     },
@@ -15678,7 +15678,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is pumpkin risotto.",
+      "en": "Today's special is the pumpkin risotto.",
       "zh": "今天的特餐是南瓜燉飯。",
       "lessonTemplate": 2
     },
@@ -15803,7 +15803,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is fruit yogurt.",
+      "en": "Today's special is the fruit yogurt.",
       "zh": "今天的特餐是水果優格。",
       "lessonTemplate": 2
     },
@@ -15928,7 +15928,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is chicken rice.",
+      "en": "Today's special is the chicken rice.",
       "zh": "今天的特餐是雞肉飯。",
       "lessonTemplate": 2
     },
@@ -16053,7 +16053,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is tomato pasta.",
+      "en": "Today's special is the tomato pasta.",
       "zh": "今天的特餐是番茄義大利麵。",
       "lessonTemplate": 2
     },
@@ -16178,7 +16178,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is grilled fish.",
+      "en": "Today's special is the grilled fish.",
       "zh": "今天的特餐是烤魚。",
       "lessonTemplate": 2
     },
@@ -16303,7 +16303,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is beef noodles.",
+      "en": "Today's special is the beef noodles.",
       "zh": "今天的特餐是牛肉麵。",
       "lessonTemplate": 2
     },
@@ -16428,7 +16428,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is vegetable curry.",
+      "en": "Today's special is the vegetable curry.",
       "zh": "今天的特餐是蔬菜咖哩。",
       "lessonTemplate": 2
     },
@@ -16553,7 +16553,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is mushroom soup.",
+      "en": "Today's special is the mushroom soup.",
       "zh": "今天的特餐是蘑菇湯。",
       "lessonTemplate": 2
     },
@@ -16678,7 +16678,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is seafood salad.",
+      "en": "Today's special is the seafood salad.",
       "zh": "今天的特餐是海鮮沙拉。",
       "lessonTemplate": 2
     },
@@ -16803,7 +16803,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is cheese sandwich.",
+      "en": "Today's special is the cheese sandwich.",
       "zh": "今天的特餐是起司三明治。",
       "lessonTemplate": 2
     },
@@ -16928,7 +16928,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is pumpkin risotto.",
+      "en": "Today's special is the pumpkin risotto.",
       "zh": "今天的特餐是南瓜燉飯。",
       "lessonTemplate": 2
     },
@@ -17053,7 +17053,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is fruit yogurt.",
+      "en": "Today's special is the fruit yogurt.",
       "zh": "今天的特餐是水果優格。",
       "lessonTemplate": 2
     },
@@ -17178,7 +17178,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is chicken rice.",
+      "en": "Today's special is the chicken rice.",
       "zh": "今天的特餐是雞肉飯。",
       "lessonTemplate": 2
     },
@@ -17303,7 +17303,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is tomato pasta.",
+      "en": "Today's special is the tomato pasta.",
       "zh": "今天的特餐是番茄義大利麵。",
       "lessonTemplate": 2
     },
@@ -17428,7 +17428,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is grilled fish.",
+      "en": "Today's special is the grilled fish.",
       "zh": "今天的特餐是烤魚。",
       "lessonTemplate": 2
     },
@@ -17553,7 +17553,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is beef noodles.",
+      "en": "Today's special is the beef noodles.",
       "zh": "今天的特餐是牛肉麵。",
       "lessonTemplate": 2
     },
@@ -17678,7 +17678,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is vegetable curry.",
+      "en": "Today's special is the vegetable curry.",
       "zh": "今天的特餐是蔬菜咖哩。",
       "lessonTemplate": 2
     },
@@ -17803,7 +17803,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is mushroom soup.",
+      "en": "Today's special is the mushroom soup.",
       "zh": "今天的特餐是蘑菇湯。",
       "lessonTemplate": 2
     },
@@ -17928,7 +17928,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is seafood salad.",
+      "en": "Today's special is the seafood salad.",
       "zh": "今天的特餐是海鮮沙拉。",
       "lessonTemplate": 2
     },
@@ -18053,7 +18053,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is cheese sandwich.",
+      "en": "Today's special is the cheese sandwich.",
       "zh": "今天的特餐是起司三明治。",
       "lessonTemplate": 2
     },
@@ -18178,7 +18178,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is pumpkin risotto.",
+      "en": "Today's special is the pumpkin risotto.",
       "zh": "今天的特餐是南瓜燉飯。",
       "lessonTemplate": 2
     },
@@ -18303,7 +18303,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is fruit yogurt.",
+      "en": "Today's special is the fruit yogurt.",
       "zh": "今天的特餐是水果優格。",
       "lessonTemplate": 2
     },
@@ -18428,7 +18428,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is chicken rice.",
+      "en": "Today's special is the chicken rice.",
       "zh": "今天的特餐是雞肉飯。",
       "lessonTemplate": 2
     },
@@ -18553,7 +18553,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is tomato pasta.",
+      "en": "Today's special is the tomato pasta.",
       "zh": "今天的特餐是番茄義大利麵。",
       "lessonTemplate": 2
     },
@@ -18678,7 +18678,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is grilled fish.",
+      "en": "Today's special is the grilled fish.",
       "zh": "今天的特餐是烤魚。",
       "lessonTemplate": 2
     },
@@ -18803,7 +18803,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is beef noodles.",
+      "en": "Today's special is the beef noodles.",
       "zh": "今天的特餐是牛肉麵。",
       "lessonTemplate": 2
     },
@@ -18928,7 +18928,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is vegetable curry.",
+      "en": "Today's special is the vegetable curry.",
       "zh": "今天的特餐是蔬菜咖哩。",
       "lessonTemplate": 2
     },
@@ -19053,7 +19053,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is mushroom soup.",
+      "en": "Today's special is the mushroom soup.",
       "zh": "今天的特餐是蘑菇湯。",
       "lessonTemplate": 2
     },
@@ -19178,7 +19178,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is seafood salad.",
+      "en": "Today's special is the seafood salad.",
       "zh": "今天的特餐是海鮮沙拉。",
       "lessonTemplate": 2
     },
@@ -19303,7 +19303,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is cheese sandwich.",
+      "en": "Today's special is the cheese sandwich.",
       "zh": "今天的特餐是起司三明治。",
       "lessonTemplate": 2
     },
@@ -19428,7 +19428,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is pumpkin risotto.",
+      "en": "Today's special is the pumpkin risotto.",
       "zh": "今天的特餐是南瓜燉飯。",
       "lessonTemplate": 2
     },
@@ -19553,7 +19553,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is fruit yogurt.",
+      "en": "Today's special is the fruit yogurt.",
       "zh": "今天的特餐是水果優格。",
       "lessonTemplate": 2
     },
@@ -19678,7 +19678,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is chicken rice.",
+      "en": "Today's special is the chicken rice.",
       "zh": "今天的特餐是雞肉飯。",
       "lessonTemplate": 2
     },
@@ -19803,7 +19803,7 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "Today's special is tomato pasta.",
+      "en": "Today's special is the tomato pasta.",
       "zh": "今天的特餐是番茄義大利麵。",
       "lessonTemplate": 2
     },
@@ -20910,8 +20910,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 13 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 13:00 對大家都方便嗎？",
+      "en": "Does 1 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 1 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -21035,8 +21035,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 14 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 14:00 對大家都方便嗎？",
+      "en": "Does 2 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 2 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -21110,8 +21110,8 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "I would appreciate an update on the product update.",
-      "zh": "我很感謝你提供產品更新的進度更新。",
+      "en": "I would appreciate an update on the product release.",
+      "zh": "我很感謝你提供產品發布的進度更新。",
       "lessonTemplate": 0
     },
     {
@@ -21160,8 +21160,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 15 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 15:00 對大家都方便嗎？",
+      "en": "Does 3 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 3 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -21285,8 +21285,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 16 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 16:00 對大家都方便嗎？",
+      "en": "Does 4 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 4 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -21410,8 +21410,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 17 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 17:00 對大家都方便嗎？",
+      "en": "Does 5 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 5 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -21535,8 +21535,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 18 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 18:00 對大家都方便嗎？",
+      "en": "Does 6 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 6 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -22360,8 +22360,8 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "I would appreciate an update on the product update.",
-      "zh": "我很感謝你提供產品更新的進度更新。",
+      "en": "I would appreciate an update on the product release.",
+      "zh": "我很感謝你提供產品發布的進度更新。",
       "lessonTemplate": 0
     },
     {
@@ -22410,8 +22410,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 13 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 13:00 對大家都方便嗎？",
+      "en": "Does 1 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 1 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -22535,8 +22535,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 14 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 14:00 對大家都方便嗎？",
+      "en": "Does 2 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 2 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -22660,8 +22660,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 15 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 15:00 對大家都方便嗎？",
+      "en": "Does 3 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 3 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -22785,8 +22785,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 16 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 16:00 對大家都方便嗎？",
+      "en": "Does 4 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 4 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -22910,8 +22910,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 17 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 17:00 對大家都方便嗎？",
+      "en": "Does 5 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 5 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -23035,8 +23035,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 18 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 18:00 對大家都方便嗎？",
+      "en": "Does 6 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 6 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -23610,8 +23610,8 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "I would appreciate an update on the product update.",
-      "zh": "我很感謝你提供產品更新的進度更新。",
+      "en": "I would appreciate an update on the product release.",
+      "zh": "我很感謝你提供產品發布的進度更新。",
       "lessonTemplate": 0
     },
     {
@@ -23910,8 +23910,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 13 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 13:00 對大家都方便嗎？",
+      "en": "Does 1 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 1 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -24035,8 +24035,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 14 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 14:00 對大家都方便嗎？",
+      "en": "Does 2 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 2 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -24160,8 +24160,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 15 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 15:00 對大家都方便嗎？",
+      "en": "Does 3 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 3 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -24285,8 +24285,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 16 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 16:00 對大家都方便嗎？",
+      "en": "Does 4 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 4 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -24410,8 +24410,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 17 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 17:00 對大家都方便嗎？",
+      "en": "Does 5 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 5 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -24535,8 +24535,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 18 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 18:00 對大家都方便嗎？",
+      "en": "Does 6 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 6 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -24860,8 +24860,8 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "I would appreciate an update on the product update.",
-      "zh": "我很感謝你提供產品更新的進度更新。",
+      "en": "I would appreciate an update on the product release.",
+      "zh": "我很感謝你提供產品發布的進度更新。",
       "lessonTemplate": 0
     },
     {
@@ -25410,8 +25410,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 13 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 13:00 對大家都方便嗎？",
+      "en": "Does 1 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 1 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -25535,8 +25535,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 14 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 14:00 對大家都方便嗎？",
+      "en": "Does 2 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 2 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -25660,8 +25660,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 15 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 15:00 對大家都方便嗎？",
+      "en": "Does 3 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 3 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -25785,8 +25785,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 16 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 16:00 對大家都方便嗎？",
+      "en": "Does 4 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 4 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -25910,8 +25910,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 17 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 17:00 對大家都方便嗎？",
+      "en": "Does 5 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 5 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -26035,8 +26035,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 18 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 18:00 對大家都方便嗎？",
+      "en": "Does 6 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 6 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -26110,8 +26110,8 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "I would appreciate an update on the product update.",
-      "zh": "我很感謝你提供產品更新的進度更新。",
+      "en": "I would appreciate an update on the product release.",
+      "zh": "我很感謝你提供產品發布的進度更新。",
       "lessonTemplate": 0
     },
     {
@@ -26910,8 +26910,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 13 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 13:00 對大家都方便嗎？",
+      "en": "Does 1 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 1 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -27035,8 +27035,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 14 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 14:00 對大家都方便嗎？",
+      "en": "Does 2 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 2 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -27160,8 +27160,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 15 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 15:00 對大家都方便嗎？",
+      "en": "Does 3 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 3 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -27285,8 +27285,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 16 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 16:00 對大家都方便嗎？",
+      "en": "Does 4 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 4 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -27360,8 +27360,8 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "I would appreciate an update on the product update.",
-      "zh": "我很感謝你提供產品更新的進度更新。",
+      "en": "I would appreciate an update on the product release.",
+      "zh": "我很感謝你提供產品發布的進度更新。",
       "lessonTemplate": 0
     },
     {
@@ -27410,8 +27410,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 17 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 17:00 對大家都方便嗎？",
+      "en": "Does 5 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 5 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -27535,8 +27535,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 18 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 18:00 對大家都方便嗎？",
+      "en": "Does 6 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 6 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -28410,8 +28410,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 13 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 13:00 對大家都方便嗎？",
+      "en": "Does 1 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 1 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -28535,8 +28535,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 14 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 14:00 對大家都方便嗎？",
+      "en": "Does 2 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 2 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -28610,8 +28610,8 @@ const fixedExampleSets = {
       "lessonTemplate": 0
     },
     {
-      "en": "I would appreciate an update on the product update.",
-      "zh": "我很感謝你提供產品更新的進度更新。",
+      "en": "I would appreciate an update on the product release.",
+      "zh": "我很感謝你提供產品發布的進度更新。",
       "lessonTemplate": 0
     },
     {
@@ -28660,8 +28660,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 15 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 15:00 對大家都方便嗎？",
+      "en": "Does 3 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 3 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -28785,8 +28785,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 16 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 16:00 對大家都方便嗎？",
+      "en": "Does 4 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 4 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -28910,8 +28910,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 17 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 17:00 對大家都方便嗎？",
+      "en": "Does 5 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 5 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
@@ -29035,8 +29035,8 @@ const fixedExampleSets = {
       "lessonTemplate": 2
     },
     {
-      "en": "Does 18 o'clock work for everyone on the calendar invite?",
-      "zh": "行事曆邀請上的 18:00 對大家都方便嗎？",
+      "en": "Does 6 o'clock work for everyone on the calendar invite?",
+      "zh": "行事曆邀請上的下午 6 點對大家都方便嗎？",
       "lessonTemplate": 2
     },
     {
