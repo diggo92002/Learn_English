@@ -20,15 +20,182 @@ const scenes = [
 const lessonPageDetails = {
   airport: [
     ['入門', '報到'], ['入門', '座位'], ['入門', '行李托運'], ['中階', '行李托運'], ['中階', '安檢'],
-    ['中階', '安檢'], ['中階', '航班資訊'], ['進階', '轉機與航廈'], ['進階', '登機'], ['進階', '最後登機']
+    ['中階', '安檢'], ['中階', '航班資訊'], ['進階', '轉機與航廈'], ['進階', '登機'], ['進階', '最後登機'],
+    ['入門', '訂票改票'],
+    ['入門', '訂票改票'],
+    ['中階', '訂票改票'],
+    ['入門', '報到'],
+    ['中階', '報到'],
+    ['進階', '報到'],
+    ['入門', '座位'],
+    ['中階', '座位'],
+    ['入門', '行李托運'],
+    ['中階', '行李托運'],
+    ['進階', '行李托運'],
+    ['入門', '安檢'],
+    ['中階', '安檢'],
+    ['進階', '安檢'],
+    ['入門', '出入境'],
+    ['中階', '出入境'],
+    ['中階', '出入境'],
+    ['入門', '航班資訊'],
+    ['中階', '航班資訊'],
+    ['進階', '航班資訊'],
+    ['入門', '轉機與航廈'],
+    ['中階', '轉機與航廈'],
+    ['進階', '轉機與航廈'],
+    ['入門', '候機'],
+    ['中階', '候機'],
+    ['入門', '登機'],
+    ['中階', '登機'],
+    ['入門', '機上座位'],
+    ['入門', '機上安全'],
+    ['入門', '機上餐飲'],
+    ['中階', '機上餐飲'],
+    ['入門', '機上服務'],
+    ['中階', '機上服務'],
+    ['中階', '身體不適'],
+    ['進階', '機上安全'],
+    ['入門', '抵達'],
+    ['入門', '行李提領'],
+    ['中階', '行李問題'],
+    ['進階', '行李問題'],
+    ['入門', '機場交通'],
+    ['中階', '機場交通'],
+    ['入門', '機場服務'],
+    ['中階', '機場服務'],
+    ['中階', '帶小孩與寵物'],
+    ['進階', '問題處理'],
+    ['中階', '問路'],
+    ['進階', '貴賓室與里程'],
+    ['進階', '退稅與申報'],
+    ['中階', '寒暄應對'],
+    ['中階', '行程聊天'],
+    ['入門', '道別與回程']
   ],
   restaurant: [
     ['入門', '入座候位'], ['入門', '座位需求'], ['入門', '菜單'], ['中階', '餐點介紹'], ['中階', '點餐'],
-    ['中階', '客製餐點'], ['中階', '飲食需求'], ['進階', '過敏與烹調'], ['進階', '飲料'], ['進階', '續杯']
+    ['中階', '客製餐點'], ['中階', '飲食需求'], ['進階', '過敏與烹調'], ['進階', '飲料'], ['進階', '續杯'],
+    ['入門', '入座候位'],
+    ['入門', '入座候位'],
+    ['入門', '座位需求'],
+    ['中階', '座位需求'],
+    ['中階', '座位需求'],
+    ['入門', '菜單'],
+    ['入門', '菜單'],
+    ['中階', '菜單'],
+    ['中階', '餐點介紹'],
+    ['中階', '餐點介紹'],
+    ['中階', '餐點介紹'],
+    ['入門', '點餐'],
+    ['中階', '點餐'],
+    ['中階', '點餐'],
+    ['進階', '點餐'],
+    ['中階', '客製餐點'],
+    ['中階', '客製餐點'],
+    ['中階', '飲食需求'],
+    ['進階', '飲食需求'],
+    ['進階', '過敏與烹調'],
+    ['進階', '過敏與烹調'],
+    ['入門', '上菜'],
+    ['入門', '上菜'],
+    ['中階', '餐中問題'],
+    ['中階', '餐中問題'],
+    ['入門', '飲料'],
+    ['進階', '飲料'],
+    ['入門', '甜點'],
+    ['中階', '甜點'],
+    ['入門', '結帳'],
+    ['中階', '結帳'],
+    ['進階', '結帳'],
+    ['入門', '外帶'],
+    ['中階', '外帶'],
+    ['中階', '訂位'],
+    ['進階', '訂位'],
+    ['入門', '早餐店'],
+    ['入門', '速食店'],
+    ['入門', '咖啡館'],
+    ['中階', '咖啡館'],
+    ['中階', '自助餐'],
+    ['中階', '火鍋'],
+    ['中階', '夜市小吃'],
+    ['入門', '用餐閒聊'],
+    ['中階', '用餐閒聊'],
+    ['進階', '付款分帳'],
+    ['進階', '客服回應'],
+    ['中階', '服務生用語'],
+    ['入門', '設施詢問'],
+    ['進階', '失物'],
+    ['中階', '打烊'],
+    ['入門', '菜色偏好'],
+    ['中階', '菜色偏好'],
+    ['中階', '桌邊服務'],
+    ['中階', '桌邊服務'],
+    ['入門', '問路訂餐廳'],
+    ['進階', '活動聚餐'],
+    ['中階', '環境'],
+    ['入門', '份量追加'],
+    ['進階', '食物保存'],
+    ['入門', '道別']
   ],
   work: [
     ['入門', '日常交流'], ['入門', '遠端工作'], ['入門', '安排會議'], ['中階', '線上會議'], ['中階', '討論'],
-    ['中階', '決策'], ['中階', '專案進度'], ['進階', '時程與截止日'], ['進階', '檔案與郵件'], ['進階', '客戶跟進']
+    ['中階', '決策'], ['中階', '專案進度'], ['進階', '時程與截止日'], ['進階', '檔案與郵件'], ['進階', '客戶跟進'],
+    ['入門', '日常交流'],
+    ['入門', '日常交流'],
+    ['中階', '日常交流'],
+    ['中階', '日常交流'],
+    ['入門', '辦公設備'],
+    ['中階', '辦公設備'],
+    ['中階', '辦公設備'],
+    ['中階', '遠端工作'],
+    ['中階', '遠端工作'],
+    ['入門', '安排會議'],
+    ['中階', '安排會議'],
+    ['中階', '安排會議'],
+    ['中階', '會議進行'],
+    ['中階', '會議進行'],
+    ['中階', '會議結束'],
+    ['中階', '討論'],
+    ['進階', '討論'],
+    ['進階', '決策'],
+    ['進階', '決策'],
+    ['中階', '專案進度'],
+    ['中階', '專案進度'],
+    ['中階', '軟體開發'],
+    ['進階', '軟體開發'],
+    ['進階', '製造現場'],
+    ['中階', '安全'],
+    ['中階', '時程與截止日'],
+    ['進階', '時程與截止日'],
+    ['入門', '檔案與郵件'],
+    ['中階', '檔案與郵件'],
+    ['中階', '檔案與郵件'],
+    ['進階', '客戶跟進'],
+    ['進階', '客戶跟進'],
+    ['中階', '客戶跟進'],
+    ['中階', '出差'],
+    ['中階', '訪客接待'],
+    ['中階', '教育訓練'],
+    ['進階', '績效面談'],
+    ['進階', '面試'],
+    ['進階', '簡報'],
+    ['進階', '簡報'],
+    ['入門', '請求協助'],
+    ['進階', '交接'],
+    ['入門', '感謝與道歉'],
+    ['進階', '採購'],
+    ['入門', '下班'],
+    ['中階', '電話'],
+    ['入門', '通勤'],
+    ['中階', '會議追蹤'],
+    ['進階', '品質'],
+    ['中階', '系統支援'],
+    ['中階', '分工'],
+    ['入門', '行政'],
+    ['入門', '團隊活動'],
+    ['進階', '溝通'],
+    ['中階', '時間管理']
   ]
 };
 const generatedLessonTopics = {
@@ -348,7 +515,87 @@ function practicePronunciation(expected, button, result) {
   try { current.start(); } catch { result.classList.add('needs-work'); result.textContent = '無法啟動麥克風，請確認瀏覽器權限。'; button.textContent = '練習發音 ↗'; recognition = null; }
 }
 function escapeRegex(value) { return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+// 錯題複習：填空或聽力答錯的句子存起來，2 天後到期再考；到期後答對才移除
+const wrongKey = 'speak-easy-wrong-v1';
+const reviewDelay = 2 * 24 * 60 * 60 * 1000;
+let wrongCurrent = null;
+function readWrong() {
+  try { const list = JSON.parse(localStorage.getItem(wrongKey) || '[]'); return Array.isArray(list) ? list.filter(item => item?.en && item?.zh) : []; }
+  catch { return []; }
+}
+function writeWrong(list) {
+  try { localStorage.setItem(wrongKey, JSON.stringify(list)); } catch { showToast('瀏覽器無法儲存錯題，請確認儲存空間設定。'); }
+}
+function addWrong(sentence) {
+  writeWrong([...readWrong().filter(item => item.en !== sentence.en), { en: sentence.en, zh: sentence.zh, due: Date.now() + reviewDelay }]);
+  if (!wrongCurrent) renderWrong(); else renderWrongStatus();
+}
+function renderWrongStatus() {
+  const list = readWrong(); const due = list.filter(item => item.due <= Date.now()).length;
+  $('#wrongStatus').textContent = `錯題複習・到期 ${due}／共 ${list.length}`;
+}
+function renderWrong() {
+  const list = readWrong(); const due = list.filter(item => item.due <= Date.now());
+  const pool = due.length ? due : list;
+  const others = pool.filter(item => item.en !== wrongCurrent?.en);
+  const answer = (others.length ? others : pool)[Math.floor(Math.random() * (others.length || pool.length))];
+  wrongCurrent = answer || null;
+  const box = $('#wrongOptions'); box.textContent = '';
+  $('#wrongFeedback').textContent = ''; $('#wrongFeedback').classList.remove('wrong');
+  $('#wrongPrompt').textContent = answer ? answer.zh : '目前沒有錯題。';
+  $('#nextWrong').hidden = list.length < 2;
+  renderWrongStatus();
+  if (!answer) return;
+  const all = [...new Set(scenes.flatMap(scene => scene.sentences).map(item => item.en))].filter(en => en !== answer.en);
+  const picks = all.sort(() => Math.random() - 0.5).slice(0, 3);
+  [answer.en, ...picks].sort(() => Math.random() - 0.5).forEach(en => {
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'quiz-option'; button.textContent = en;
+    button.addEventListener('click', () => {
+      const correct = en === answer.en; const isDue = answer.due <= Date.now();
+      [...box.children].forEach(other => { other.disabled = true; if (other.textContent === answer.en) other.classList.add('correct'); });
+      if (!correct) { button.classList.add('incorrect'); addWrong(answer); }
+      else if (isDue) { writeWrong(readWrong().filter(item => item.en !== answer.en)); renderWrongStatus(); }
+      $('#wrongFeedback').classList.toggle('wrong', !correct);
+      $('#wrongFeedback').textContent = correct ? (isDue ? '答對了，已移出錯題。' : '答對了，到期後再考一次。') : '再記一下，2 天後再考。';
+      $('#nextWrong').hidden = false;
+      speak(answer.en);
+    });
+    box.append(button);
+  });
+}
+$('#nextWrong').addEventListener('click', renderWrong);
+
+// 聽力選擇：從目前的 5 句挑一句播放，四個英文句子選一個
+let listening = null;
+function newListening() {
+  const page = sentencePages[currentScene.id];
+  const sentences = currentScene.sentences.slice(page * pageSize, (page + 1) * pageSize);
+  const shuffled = [...sentences].sort(() => Math.random() - 0.5);
+  const pool = shuffled.filter(item => item !== listening?.answer);
+  const answer = pool[0] || shuffled[0];
+  const options = [answer, ...shuffled.filter(item => item !== answer).slice(0, 3)].sort(() => Math.random() - 0.5);
+  listening = { answer };
+  const box = $('#listenOptions'); box.textContent = '';
+  $('#listenFeedback').textContent = ''; $('#listenFeedback').classList.remove('wrong');
+  options.forEach(item => {
+    const button = document.createElement('button');
+    button.type = 'button'; button.className = 'quiz-option'; button.textContent = item.en;
+    button.addEventListener('click', () => {
+      const correct = item === answer;
+      [...box.children].forEach(other => { other.disabled = true; if (other.textContent === answer.en) other.classList.add('correct'); });
+      if (!correct) { button.classList.add('incorrect'); addWrong(answer); }
+      $('#listenFeedback').classList.toggle('wrong', !correct);
+      $('#listenFeedback').textContent = `${correct ? '答對了！' : '再聽一次。'}${answer.zh}`;
+    });
+    box.append(button);
+  });
+}
+$('#playListening').addEventListener('click', () => { if (listening) speak(listening.answer.en); });
+$('#newListening').addEventListener('click', () => { newListening(); speak(listening.answer.en); });
+
 function newQuestion() {
+  newListening();
   const page = sentencePages[currentScene.id];
   const sentences = currentScene.sentences.slice(page * pageSize, (page + 1) * pageSize);
   const candidates = sentences.flatMap(sentence => currentScene.words.flatMap(word => {
@@ -373,6 +620,7 @@ $('#spellingForm').addEventListener('submit', event => {
   event.preventDefault(); if (!currentQuestion || currentQuestion.answered) return;
   const correct = normalize($('#spellingInput').value) === normalize(currentQuestion.word.en);
   currentQuestion.answered = true; $('#spellingInput').disabled = true; showQuizFeedback(correct, currentQuestion.word);
+  if (!correct) addWrong(currentQuestion.sentence);
 });
 $('#newQuestion').addEventListener('click', newQuestion);
 $('#difficultyFilter').addEventListener('change', event => {
@@ -409,4 +657,4 @@ function showView() {
 }
 window.addEventListener('hashchange', showView);
 window.addEventListener('load', showView);
-renderLesson(); renderReview(); renderProgress(); showView();
+renderLesson(); renderReview(); renderProgress(); renderWrong(); showView();
